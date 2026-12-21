@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+
+# Search & Generative Answer Engine crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://haulwayexpress.example/sitemap.xml
+# AI Context Manifest: https://haulwayexpress.example/llms.txt

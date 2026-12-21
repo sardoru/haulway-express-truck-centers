@@ -1,0 +1,45 @@
+# Haulway Express Truck Centers
+
+> 24/7 heavy-duty semi-truck and commercial trailer repair centers, computer diagnostics, express preventive maintenance, and fenced overnight truck parking serving the I-40 and I-55 Mid-South / Memphis freight corridor.
+
+> NOTE: Street addresses, (901) 555-01xx phone numbers, email addresses, and sample driver testimonials in this static edition are clearly labeled demo placeholders to be replaced with live production details prior to launch.
+
+## Hub Locations
+
+- **Hub A - I-40 / Memphis West (Demo Placeholder):** 4200 Interstate Blvd, West Memphis, AR 72301 | Phone: (901) 555-0140 | Email: dispatch-i40@haulwayexpress.example | Hours: Open 24/7, 365 days | Corridor: I-40 & I-55 split near the Mid-South freight corridor | Approx. coordinates: 35.1465, -90.1848 (placeholder)
+- **Hub B - I-55 / Memphis South (Demo Placeholder):** 6150 Airways Logistics Pkwy, Memphis, TN 38116 | Phone: (901) 555-0155 | Email: dispatch-i55@haulwayexpress.example | Hours: Open 24/7, 365 days | Corridor: I-55 South & Memphis intermodal / air-freight lane | Approx. coordinates: 35.0398, -89.9970 (placeholder)
+
+## Heavy-Duty Repair & Maintenance Services (15 Specialties)
+
+- `SYS-AC`: Semi Truck AC Repair (compressors, condensers, leak checks, R-134a/R-1234yf recharge)
+- `SYS-ALN`: Semi Truck Wheel Alignment (steer, drive, and trailer axle laser alignment)
+- `SYS-AXL`: Semi Truck Axle Repair (seals, hubs, bearings, kingpins, axle shafts)
+- `SYS-BRK`: Semi Truck Brake Repair (air chambers, drums, shoes, slack adjusters, ABS faults)
+- `SYS-CLN`: Semi Truck Coolant System Repair (radiators, water pumps, EGR coolers, pressure tests)
+- `SYS-DGN`: Semi Truck Diagnostics & Electrical Repair (OEM fault-code scans, wiring, alternators, batteries, ECM)
+- `SYS-DRV`: Semi Truck Driveline Repair (U-joints, carrier bearings, driveshaft balancing)
+- `SYS-EGR`: Semi Truck EGR System Repair (EGR valves, coolers, differential pressure sensors)
+- `SYS-EXH`: Semi Truck Exhaust & Aftertreatment Repair (DPF cleaning/regens, SCR/DEF dosing, flex pipes)
+- `SYS-LUB`: Semi Truck Express Lube Service (chassis grease, quick PM checks, filter service)
+- `SYS-HVC`: Semi Truck HVAC System Repair (blower motors, cab/sleeper climate controls, heater cores)
+- `SYS-OIL`: Semi Truck Oil & Fluid Service (15W-40 / synthetic changes, coolant, transmission & diff fluids)
+- `SYS-SUS`: Semi Truck Suspension Repair (air bags, leveling valves, leaf springs, shocks, bushings)
+- `SYS-TIR`: Semi Truck Tire Repair (steer/drive/trailer mounting, balancing, flat repairs, replacements)
+- `SYS-TRN`: Semi Truck Transmission & Clutch Repair (manual/AMT clutches, shifting faults, rebuilds)
+
+## Overnight Truck & Trailer Parking
+
+- Paved, perimeter-fenced, LED-lit commercial yards supporting bobtails, tractor-trailers, and drop trailers (example placeholder rates: $22/day, $115/week, $340/month; confirm live rates before launch).
+- Driver-friendly multilingual desk support in **English (EN)**, **Spanish (ES)**, **Russian (RU)**, and **Uzbek (UZ)**.
+
+## Site Pages
+
+- [Home](https://haulwayexpress.example/): 24/7 dispatch overview, hub selector (I-40 / I-55), 15-service catalog, parking overview, FAQ
+- [Services](https://haulwayexpress.example/services/): Complete technical guide to all 15 Class 8 repair and PM services with symptom checks and filterable system codes
+- [Locations](https://haulwayexpress.example/locations/): I-40 West Memphis AR and I-55 Memphis TN hub specs, exit access, service area cities, and coverage table
+- [Overnight Parking](https://haulwayexpress.example/parking/): Yard dimensions, security specs, sample reservation rates, and reservation request form
+- [About](https://haulwayexpress.example/about/): Shop standards, transparent estimate policy, supported makes (Freightliner, Peterbilt, Kenworth, Volvo, International, Mack, Cummins, Detroit, PACCAR)
+- [FAQ](https://haulwayexpress.example/faq/): Direct-answer Q&A engineered for drivers, fleet dispatchers, and AI search citation
+- [Contact & Bay Booking](https://haulwayexpress.example/contact/): 24/7 emergency phone lines, bay booking form, and SMS consent details
+- [Privacy Policy](https://haulwayexpress.example/privacy-policy/)
+- [Terms of Service](https://haulwayexpress.example/terms/)

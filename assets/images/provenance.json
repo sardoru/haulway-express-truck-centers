@@ -1,0 +1,28 @@
+{
+  "assets": [
+    {
+      "file": "hero-truck-center.webp",
+      "source": "Nano Banana (image-generator subagent)",
+      "created": "2026-12-21",
+      "prompt": "Modern, spotless American Class 8 semi-truck repair center along a wide Mid-South interstate highway corridor near Memphis at crisp late-afternoon daylight. Three tall open steel service bay doors, concrete aprons, two unbranded white and dark charcoal sleeper semi-trucks, subtle deep-green architectural trim, no text/logos/watermarks."
+    },
+    {
+      "file": "diagnostics-bay.webp",
+      "source": "Nano Banana (image-generator subagent)",
+      "created": "2026-12-21",
+      "prompt": "Spotless modern heavy-duty diesel truck repair bay in daylight. Commercial truck technician in dark workwear and safety glasses inspecting an open Class 8 diesel engine compartment holding a rugged black diagnostic tablet, high-bay LED lighting, sealed concrete floor, no text/logos/watermarks."
+    },
+    {
+      "file": "axle-brake-bay.webp",
+      "source": "Nano Banana (image-generator subagent)",
+      "created": "2026-12-21",
+      "prompt": "Close-up documentary photograph inside a commercial semi-truck service bay showing heavy-duty drive axle on jack stands over concrete pit, steel brake drum, air brake chamber, leaf/air suspension, commercial dual tires, no text/logos/watermarks."
+    },
+    {
+      "file": "truck-parking-yard.webp",
+      "source": "Nano Banana (image-generator subagent)",
+      "created": "2026-12-21",
+      "prompt": "Wide aerial-angle dusk photograph of a secure modern commercial semi-truck and trailer overnight parking yard right beside a U.S. interstate highway in flat Mid-South terrain, striped asphalt stalls, unbranded white and slate dry-van trailers, tall chain-link fencing, bright LED floodlights, clean gatehouse, no text/logos/watermarks."
+    }
+  ]
+}
