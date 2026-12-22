@@ -2,6 +2,11 @@
 
 Static, multi-page heavy-duty commercial truck and trailer repair website built for the **I-40 and I-55 Mid-South / Memphis freight corridor** — engineered as a fast, accessible, SEO- and GEO-optimized (Generative Engine Optimization) replacement architecture modeled on the service catalog of `express80.com`, with original copy, custom photography, multilingual driver support, and zero framework runtime overhead.
 
+### Live Deployments
+- **Standalone Site (Vercel):** https://haulway-express-truck-centers.vercel.app
+- **Portfolio Route (`sardoru.com`):** https://sardoru.com/haulway/express
+- **GitHub Repository:** https://github.com/sardoru/haulway-express-truck-centers
+
 > **Demo Placeholder Notice:** Street addresses (`4200 Interstate Blvd, West Memphis, AR 72301` and `6150 Airways Logistics Pkwy, Memphis, TN 38116`), phone lines (`(901) 555-0140` / `(901) 555-0155`), emails (`@haulwayexpress.example`), bay/stall counts, and `$22/$115/$340` parking rates are clearly labeled placeholders ready to swap with live production details prior to launch.
 
 ---
